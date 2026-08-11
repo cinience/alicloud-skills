@@ -293,7 +293,6 @@ dashscope_api_key = 你的DashScope API Key
 | ai/multimodal | aliyun-qwen-ocr | 技能 `aliyun-qwen-ocr` 的能力说明，详见对应 SKILL.md。 | `skills/ai/multimodal/aliyun-qwen-ocr` |
 | ai/multimodal | aliyun-qwen-omni | 技能 `aliyun-qwen-omni` 的能力说明，详见对应 SKILL.md。 | `skills/ai/multimodal/aliyun-qwen-omni` |
 | ai/multimodal | aliyun-qwen-vl | 技能 `aliyun-qwen-vl` 的能力说明，详见对应 SKILL.md。 | `skills/ai/multimodal/aliyun-qwen-vl` |
-| ai/platform | aliyun-pai-workspace | 通过 OpenAPI/SDK 管理 Alibaba Cloud Platform for Artificial Intelligence PAI - AIWorkspace (AIWorkSpace)，用于资源查询、创建或更新配置、状态查询与故障排查。 | `skills/ai/platform/aliyun-pai-workspace` |
 | ai/recommendation | aliyun-airec-manage | 通过 OpenAPI/SDK 管理 Alibaba Cloud AIRec (Airec)，用于资源查询、创建或更新配置、状态查询与故障排查。 | `skills/ai/recommendation/aliyun-airec-manage` |
 | ai/research | aliyun-qwen-deep-research | 技能 `aliyun-qwen-deep-research` 的能力说明，详见对应 SKILL.md。 | `skills/ai/research/aliyun-qwen-deep-research` |
 | ai/search | aliyun-dashvector-search | 使用 Python SDK 构建 DashVector 向量检索能力，支持集合创建、写入与相似度查询。 | `skills/ai/search/aliyun-dashvector-search` |
@@ -330,6 +329,8 @@ dashscope_api_key = 你的DashScope API Key
 | ai/video | aliyun-wan-videoedit | 技能 `aliyun-wan-videoedit` 的能力说明，详见对应 SKILL.md。 | `skills/ai/video/aliyun-wan-videoedit` |
 | backup/aliyun-bdrc-backup | aliyun-bdrc-backup | 通过 OpenAPI/SDK 管理 Alibaba Cloud Backup and Disaster Recovery Center (BDRC)，用于资源查询、创建或更新配置、状态查询与故障排查。 | `skills/backup/aliyun-bdrc-backup` |
 | backup/aliyun-hbr-backup | aliyun-hbr-backup | 通过 OpenAPI/SDK 管理 Alibaba Cloud Cloud Backup (hbr)，用于资源查询、创建或更新配置、状态查询与故障排查。 | `skills/backup/aliyun-hbr-backup` |
+| compute/acs | alicloud-acs-agent-sandbox | 技能 `alicloud-acs-agent-sandbox` 的能力说明，详见对应 SKILL.md。 | `skills/compute/acs/alicloud-acs-agent-sandbox` |
+| compute/acs | alicloud-acs-cluster | 技能 `alicloud-acs-cluster` 的能力说明，详见对应 SKILL.md。 | `skills/compute/acs/alicloud-acs-cluster` |
 | compute/ecs | aliyun-ecs-manage | 技能 `aliyun-ecs-manage` 的能力说明，详见对应 SKILL.md。 | `skills/compute/ecs/aliyun-ecs-manage` |
 | compute/ecs | aliyun-ecs-spot-provision | 技能 `aliyun-ecs-spot-provision` 的能力说明，详见对应 SKILL.md。 | `skills/compute/ecs/aliyun-ecs-spot-provision` |
 | compute/fc | aliyun-fc-agentrun | 通过 OpenAPI 管理 Function Compute AgentRun 资源，支持运行时、端点与状态查询。 | `skills/compute/fc/aliyun-fc-agentrun` |
