@@ -413,4 +413,4 @@ See: `examples/industry-use-cases.md`
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=cinience/alicloud-skills&type=Date)](https://star-history.com/#cinience/alicloud-skills&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=cinience/alicloud-skills&type=Date)](https://star-history.dera.page/#cinience/alicloud-skills&Date)
